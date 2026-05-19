@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Johny Afrem | Computer Systems and Networks</title>
+  <meta name="description" content="Portfolio of Johny Afrem, a master's student in Computer Systems and Networks at Chalmers University of Technology.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home">Johny Afrem</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#reports">Reports</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Johny Afrem</h1>
+        <div class="affiliation-badge" aria-label="Chalmers University of Technology affiliation">
+          <span class="affiliation-mark">C</span>
+          <span>Chalmers University of Technology</span>
+        </div>
+        <p class="hero-text">
+          I am a master's student in Computer Systems and Networks at Chalmers University
+          of Technology, with interests in cybersecurity, distributed systems, IoT
+          networking, embedded systems, and performance analysis.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="#reports">Read Reports</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>Academic profile</h2>
+      </div>
+      <div class="content-grid">
+        <p>
+          I am currently studying the MSc program in Computer Systems and Networks at
+          Chalmers University of Technology. I also hold a bachelor's degree in Computer
+          Science and Engineering, completed in 2024. My studies have given me a strong
+          foundation in how software, hardware, networks, and distributed systems interact
+          in real computing environments.
+        </p>
+        <p>
+          My academic and project work spans federated learning security, TPM-based V2X
+          communication, IoT network performance, parallel computing, embedded CAN systems,
+          and data visualization. I enjoy projects where theory has to meet practical
+          constraints: limited devices, real network behavior, security trade-offs, and
+          performance measurements that reveal how a system actually behaves.
+        </p>
+        <p>
+          I also work as a teaching assistant in Computer Networks at Chalmers, where I help
+          students with coding tasks, debugging, environment setup, and networking concepts.
+          That role has strengthened both my technical troubleshooting and my ability to
+          explain complex ideas clearly.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section muted">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2>Technical areas</h2>
+      </div>
+      <div class="skill-list">
+        <span>Computer Networks</span>
+        <span>Cybersecurity</span>
+        <span>Distributed Systems</span>
+        <span>Federated Learning</span>
+        <span>TPM 2.0</span>
+        <span>IoT Systems</span>
+        <span>Embedded Systems</span>
+        <span>Parallel Computing</span>
+        <span>Python</span>
+        <span>C</span>
+        <span>Java</span>
+        <span>Performance Testing</span>
+        <span>Bash</span>
+        <span>Docker</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected work</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <p class="card-kicker">Cybersecurity</p>
+          <h3>Federated Learning Security for Battery Management Systems</h3>
+          <p>
+            Master's thesis project with Cognivity AI, investigating model poisoning
+            attacks and server-side mitigation methods in hierarchical federated learning.
+            The work connects cybersecurity with real system constraints, focusing on how
+            distributed models can remain useful when some clients behave maliciously.
+          </p>
+          <a href="#contact" aria-label="Federated learning security thesis is currently in development">Currently in development</a>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Security and Communication</p>
+          <h3>Secure V2X Communication with TPM 2.0</h3>
+          <p>
+            Implemented encrypted communication between Raspberry Pi devices using TPM
+            2.0 modules for key handling and secure message exchange. I focused on the
+            cryptographic flow, key exchange, and practical latency trade-offs when adding
+            hardware-backed security to vehicle-style communication.
+          </p>
+          <a href="reports/secure-v2x-tpm.pdf" aria-label="Read Secure V2X Communication with TPM 2.0 report">Read report</a>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Networking</p>
+          <h3>IoT Network Performance Across Link Types</h3>
+          <p>
+            Investigated Ethernet, Wi-Fi, and 5G performance in Raspberry Pi-based
+            IoT networks using scripting, measurement, and analysis. My contribution was
+            centered on building the communication setup, testing different topologies,
+            and turning raw transfer results into meaningful comparisons.
+          </p>
+          <a href="reports/iot-network-performance.pdf" aria-label="Read IoT Network Performance Across Link Types report">Read report</a>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Parallel Computing</p>
+          <h3>Block Tri-diagonal Solver</h3>
+          <p>
+            Worked on the MPI part of a parallel scientific computing project, distributing
+            computation and communication for a block tri-diagonal solver. The project was
+            a good exercise in thinking about performance beyond code correctness: data
+            movement, synchronization, and how a solver scales across workers.
+          </p>
+          <a href="reports/block-tridiagonal-solver.pdf" aria-label="Read Block Tri-diagonal Solver report">Read report</a>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Data Visualization</p>
+          <h3>Volvo Cars Waste Dashboard</h3>
+          <p>
+            Contributed to an interactive sustainability dashboard for waste-data analysis,
+            focusing mainly on the front-end and interface side. The goal was to make Excel
+            data easier to explore, compare, and discuss, turning static waste records into
+            a clearer decision-support view.
+          </p>
+          <a href="reports/volvo-waste-dashboard.pdf" aria-label="Read Volvo Cars Waste Dashboard report">Read report</a>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">Embedded Systems</p>
+          <h3>CAN-based Alarm System</h3>
+          <p>
+            Built parts of an embedded security and communication system using CAN bus,
+            including sensor integration and alarm-related behavior. I worked with the
+            vibration sensor and range finder, connecting physical signals to system events
+            in a small but complete embedded communication setup.
+          </p>
+          <a href="reports/can-alarm-system.pdf" aria-label="Read CAN-based Alarm System report">Read report</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="reports" class="section muted">
+      <div class="section-heading">
+        <p class="eyebrow">Reports</p>
+        <h2>Project reports</h2>
+      </div>
+      <div class="report-list">
+        <a class="report-item" href="reports/secure-v2x-tpm.pdf">
+          <span>Secure V2X Communication Through TPM 2.0</span>
+          <small>PDF</small>
+        </a>
+        <a class="report-item" href="reports/iot-network-performance.pdf">
+          <span>Analysis of Transfer Speeds Across Different Link Types</span>
+          <small>PDF</small>
+        </a>
+        <a class="report-item" href="reports/block-tridiagonal-solver.pdf">
+          <span>Block Tri-diagonal Solver</span>
+          <small>PDF</small>
+        </a>
+        <a class="report-item" href="reports/can-alarm-system.pdf">
+          <span>CAN-based Intrusion Alarm System</span>
+          <small>PDF</small>
+        </a>
+        <a class="report-item" href="reports/volvo-waste-dashboard.pdf">
+          <span>Volvo Cars Waste Dashboard</span>
+          <small>PDF</small>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect</h2>
+      </div>
+      <p>
+        Contact me by email or LinkedIn.
+      </p>
+      <div class="email-list">
+        <p><strong>Gmail:</strong> Jhony.afrerm@gmail.com</p>
+        <p><strong>Chalmers:</strong> Afrem@chalmers.se</p>
+      </div>
+      <div class="contact-links">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Jhony.afrerm%40gmail.com" target="_blank" rel="noopener">Email Gmail</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Afrem%40chalmers.se" target="_blank" rel="noopener">Email Chalmers</a>
+        <a href="https://github.com/JohnyAfrem" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/search/results/people/?keywords=Johny%20Afrem" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
